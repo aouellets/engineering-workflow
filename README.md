@@ -1,8 +1,8 @@
 # Engineering Workflow
 
-**The git, review, and release workflow every senior engineer already uses.** — built in-house by [Skill&nbsp;Me](https://skillme.dev).
+**For engineers using Claude: from test-first code to review, clean commit, PR & release.** — built in-house by [Skill&nbsp;Me](https://skillme.dev).
 
-Commit messages, PR descriptions, changelogs, readmes, code review, TypeScript strict mode, and TDD — the core workflow skills that separate professional engineers.
+Reach for this when you want the craft around a change to stay disciplined instead of rushed. It runs the whole arc: write code test-first and keep the types honestly strict, self-review the diff systematically, then turn it into a clean conventional commit, a reviewer-ready PR description, and the changelog and README updates a release needs — so the parts engineers get judged on come out consistent rather than improvised at the end.
 
 ⭐ **If this is useful, star the repo** — it's how we gauge what to build next.
 
