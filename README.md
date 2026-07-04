@@ -9,7 +9,7 @@ Reach for this when you want the craft around a change to stay disciplined inste
 ## Install
 
 - **From the catalog:** [skillme.dev/pack/engineering-workflow](https://skillme.dev/pack/engineering-workflow) — install the whole pack into Claude in one step.
-- **With the skills CLI:** `npx skills add aouellets/engineering-workflow`
+- **With the skills CLI:** `npx skills add SkillMedev/engineering-workflow`
 - **Manually:** copy any `skills/<slug>/SKILL.md` into your Claude skills directory.
 
 ## Skills in this pack
