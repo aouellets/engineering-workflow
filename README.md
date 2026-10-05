@@ -1,16 +1,17 @@
 # Engineering Workflow
 
-**For engineers using Claude: from test-first code to review, clean commit, PR & release.** — built in-house by [Skill&nbsp;Me](https://skillme.dev).
+**For engineers using Claude: from test-first code to review, clean commit, PR & release.** — built in-house by [Skill&nbsp;Me](https://skillme.dev/?utm_source=github&utm_medium=readme&utm_campaign=pack-engineering-workflow).
 
 Reach for this when you want the craft around a change to stay disciplined instead of rushed. It runs the whole arc: write code test-first with a full worked red-green-refactor cycle, enforce honestly strict TypeScript (the exact tsconfig flags plus a flag-by-flag migration path for loose codebases), self-review the diff as six ordered passes with concrete red flags, then turn it into a clean conventional commit, a reviewer-ready PR description, and a Keep-a-Changelog entry whose version bump follows mechanically from the categories - so the parts engineers get judged on come out consistent rather than improvised at the end.
 
-⭐ **If this is useful, star the repo** — it's how we gauge what to build next.
-
 ## Install
 
-- **From the catalog:** [skillme.dev/pack/engineering-workflow](https://skillme.dev/pack/engineering-workflow) — install the whole pack into Claude in one step.
+- **Claude, ChatGPT, Codex, Cursor (connector):** [install the whole pack from skillme.dev](https://skillme.dev/pack/engineering-workflow?utm_source=github&utm_medium=readme&utm_campaign=pack-engineering-workflow) — one connection, then ask for any skill by name.
+- **As files for Codex, Cursor, or Claude Code:** `npx @skillme/cli add changelog-generator code-review-checklist typescript-strict tdd-expert --target all`
 - **With the skills CLI:** `npx skills add SkillMedev/engineering-workflow`
-- **Manually:** copy any `skills/<slug>/SKILL.md` into your Claude skills directory.
+- **Manually:** copy any `skills/<slug>/SKILL.md` into `.agents/skills/`, `.cursor/skills/`, or `.claude/skills/`.
+
+⭐ **If this is useful, star the repo** — it's how we gauge what to build next.
 
 ## Skills in this pack
 
@@ -26,4 +27,4 @@ Reach for this when you want the craft around a change to stay disciplined inste
 ## License
 
 MIT — see [LICENSE](LICENSE). Skills are portable `SKILL.md` files; the canonical
-copies live in the [Skill&nbsp;Me catalog](https://skillme.dev).
+copies live in the [Skill&nbsp;Me catalog](https://skillme.dev/browse?utm_source=github&utm_medium=readme&utm_campaign=pack-engineering-workflow).
